@@ -1,0 +1,11 @@
+[PASS] 01 rata-rata x1 pada (3,4): = 0
+[PASS] 01 rata-rata x1^2 pada (3,4): = 25/2
+[PASS] Proposisi 2.8 umum: = x1**2/2 + x2**2/2
+[PASS] Proposisi 2.4 (norma invarian): selisih = 0
+[PASS] 02 rata-rata x1 S3: = 3
+[PASS] 02 rata-rata x1^2 S3: = 41/3
+[PASS] Lemma 2.1 (S3, f=x1^2): R f(sigma.x) = R f(x) untuk setiap sigma
+[PASS] Proposisi 2.5 (z^2 zbar bukan invarian): rata-rata fase = 0, turunan terhadap phi tidak nol: True
+[PASS] Proposisi 2.5 kontras (|z|^2 invarian): turunan terhadap phi = 0
+
+Ringkasan: 9/9 PASS
