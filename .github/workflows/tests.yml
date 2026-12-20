@@ -21,3 +21,5 @@ jobs:
         run: ruff check src tests
       - name: Uji (pytest)
         run: pytest -q
+      - name: Verifikasi simbolik (SymPy)
+        run: python scripts/verify_symbolic.py
