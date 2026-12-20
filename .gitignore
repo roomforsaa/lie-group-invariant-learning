@@ -1,0 +1,20 @@
+# Lingkungan virtual dan cache
+.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+# Rahasia: jangan pernah diunggah
+.env
+.env.*
+*.pem
+*.key
+id_rsa*
+id_ed25519*
+credentials*
+secrets*
+# Keluaran sementara
+*.tmp
+.DS_Store
