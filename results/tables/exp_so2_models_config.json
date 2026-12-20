@@ -1,0 +1,19 @@
+{
+  "nama": "exp_so2_models",
+  "seed": 20261221,
+  "sample_sizes": [
+    20,
+    50,
+    200,
+    1000
+  ],
+  "ulangan": 10,
+  "n_test": 2000,
+  "noise_sigma": 0.05,
+  "mlp_hidden": [
+    16
+  ],
+  "mlp_max_iter": 2000,
+  "augment_rotations": 8,
+  "group_avg_rotations": 8
+}
