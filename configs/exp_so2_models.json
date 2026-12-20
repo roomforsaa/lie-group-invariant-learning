@@ -1,0 +1,14 @@
+{
+  "nama": "exp_so2_models",
+  "seed": 20261221,
+  "target": "f(x) = ||x||^2 + 0.5 * ||x||^4 (invarian terhadap SO(2) pada R^2)",
+  "sample_sizes": [20, 50, 200, 1000],
+  "ulangan": 10,
+  "n_test": 2000,
+  "noise_sigma": 0.05,
+  "mlp_hidden": [16],
+  "mlp_max_iter": 2000,
+  "augment_rotations": 8,
+  "group_avg_rotations": 8,
+  "distribusi_x": "N(0, I_2) untuk latih DAN uji (versi awal memakai uji N(0,1.5^2) dan menghasilkan ketidakcocokan distribusi; lihat docs/experimental_design.md)", "catatan": "Target SENGAJA invarian sehingga E_inv dapat diukur; hasil bukan bukti universal. Kapasitas MLP kecil (satu lapis 16 unit)."
+}
