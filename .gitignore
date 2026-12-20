@@ -18,3 +18,4 @@ secrets*
 # Keluaran sementara
 *.tmp
 .DS_Store
+*.egg-info/
