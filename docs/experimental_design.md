@@ -1,6 +1,6 @@
 # Desain dan hasil eksperimen — Proyek A (SO(2), target invarian)
 
-Status: **eksperimen pertama selesai** (bukti numerik, bukan bukti matematis).
+Status: **eksperimen pertama selesai** (bukti numerik).
 
 ## Pertanyaan
 Pada target yang dijamin invarian SO(2), bagaimana galat uji dan galat invariansi $E_{\text{inv}}$ dari empat model berubah terhadap ukuran sampel latih $n$?
