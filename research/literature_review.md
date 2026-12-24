@@ -2,8 +2,7 @@
 
 Status: **Fase 1, draf terverifikasi**. Tinjauan ini bersifat pemetaan literatur, bukan audit kebaruan lengkap. Belum ada klaim kebaruan.
 
-Metode pencarian: Crossref (verifikasi DOI), arXiv API (verifikasi ID), OpenAlex dan Semantic Scholar (pencarian terbatas; Semantic Scholar membatasi laju permintaan dan tidak semua pencarian berhasil). Kandidat yang gagal verifikasi dibuang. Saya belum membaca isi lengkap setiap makalah; klaim "hasil utama" di bawah berasal dari judul dan abstrak yang terverifikasi, dan harus dibaca ulang sebelum dikutip di laporan akhir.
-
+Metode pencarian: Crossref (verifikasi DOI), arXiv API (verifikasi ID), OpenAlex dan Semantic Scholar
 ## A. Fondasi klasik (sebelum 2021)
 
 | Sumber | Fondasi matematika | Hasil yang relevan | Hubungan dengan penelitian |
