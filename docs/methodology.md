@@ -5,7 +5,7 @@ Status: **Fase 1, draf**.
 ## Pertanyaan penelitian
 Lihat `research/research_questions.md`.
 
-## Hipotesis (dinyatakan sebagai hipotesis, bukan hasil)
+## Hipotesis 
 - H1: Pada data sintetis dengan grup SO(2) yang diketahui, fitur invarian eksplisit (norma kuadrat) menurunkan galat invariansi E_inv menjadi mendekati nol secara eksak, sedangkan MLP biasa tidak.
 - H2: Pada sampel kecil, model dengan fitur invarian eksplisit memerlukan data pelatihan lebih sedikit untuk mencapai galat uji tertentu dibanding MLP biasa. (Ini hipotesis; belum diuji.)
 - H3: Jika fungsi target tidak invarian, model dengan invarian eksplisit gagal secara sistematis (bias struktural). (Hipotesis.)
