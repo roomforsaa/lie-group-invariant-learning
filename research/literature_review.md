@@ -42,8 +42,7 @@ Metode pencarian: Crossref (verifikasi DOI), arXiv API (verifikasi ID), OpenAlex
 
 1. Dengan literatur di atas, **gagasan dasar invariansi dan group averaging sudah dipahami dengan baik**. Proyek A tidak boleh mengklaim kebaruan teoretis.
 2. Kemungkinan kontribusi yang layak diuji: implementasi terkontrol yang membandingkan MLP biasa, augmentasi, fitur invarian eksplisit, dan group averaging pada grup SO(2), SO(3), dan permutasi dengan galat invariansi yang didefinisikan jelas. Ini replikasi terverifikasi, bukan kebaruan.
-3. Yang belum diverifikasi: apakah ada studi yang secara spesifik membandingkan invarian polinomial eksplisit (Hilbert) dengan group averaging pada skala kecil dengan CPU. Pencarian Semantic Scholar tidak berhasil karena pembatasan laju; ini harus dilanjutkan pada Fase 1 berikutnya.
-
+3. Yang belum diverifikasi: apakah ada studi yang secara spesifik membandingkan invarian polinomial eksplisit (Hilbert) dengan group averaging pada skala kecil dengan CPU. 
 ## Daftar pustaka (IEEE)
 
 [1] D. Hilbert, "Ueber die Theorie der algebraischen Formen," *Math. Ann.*, 1890, doi: 10.1007/BF01208503. (Volume dan halaman belum diverifikasi.)
