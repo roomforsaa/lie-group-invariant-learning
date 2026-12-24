@@ -38,7 +38,7 @@ Metode pencarian: Crossref (verifikasi DOI), arXiv API (verifikasi ID), OpenAlex
 | [19] Yarotsky, doi:10.1007/s00365-021-09546-1 (2021) | Aproksimasi | Aproksimasi universal pemetaan invarian oleh jaringan saraf | Dasar aproksimasi |
 | [20] Villar et al., arXiv:2106.06610 (2021) | Invarian skalar | Ekuivarian pembelajaran mesin dan skalar universal | Dekat dengan invarian polinomial |
 
-## Ringkasan celah (jujur)
+## Ringkasan celah 
 
 1. Dengan literatur di atas, **gagasan dasar invariansi dan group averaging sudah dipahami dengan baik**. Proyek A tidak boleh mengklaim kebaruan teoretis.
 2. Kemungkinan kontribusi yang layak diuji: implementasi terkontrol yang membandingkan MLP biasa, augmentasi, fitur invarian eksplisit, dan group averaging pada grup SO(2), SO(3), dan permutasi dengan galat invariansi yang didefinisikan jelas. Ini replikasi terverifikasi, bukan kebaruan.
